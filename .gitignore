@@ -1,0 +1,33 @@
+# Course-derived material (Tech Leads Club — "IA First"). Do NOT commit:
+# the raw videos, transcripts and subtitles are copyrighted course content.
+*.mp4
+*.mkv
+*.mov
+*.m4a
+*.webm
+*.srt
+*.txt
+
+# Build/analysis artifacts and internal rationale — not part of the shipped harness.
+_wf_result.json
+_wf_reclass.json
+_checklist_candidatos.txt
+requisitos-skills-agents.md
+escopos-classificacao.md
+catalogo-curado.md
+plano-implementacao.md
+plano-continuacao.md
+_fakeflix_AGENTS.md
+
+# Build scripts da analise das transcricoes (raiz). Os workflows do harness
+# (.claude/workflows/*.workflow.js) SAO versionados.
+/analyze-transcripts.workflow.js
+/reclassify-scopes.workflow.js
+
+# Session handoff scratch
+.claude/handoff-last.md
+
+# Runtime / local-only
+.claude/scheduled_tasks.lock
+transcribe.py
+wsl-migration/

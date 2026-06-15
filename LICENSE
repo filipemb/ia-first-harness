@@ -1,0 +1,27 @@
+# License — Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+Copyright (c) 2026 Filipe Marinho de Brito
+
+This work — the "IA First Harness" (the rules, references, skills, agents,
+hooks, workflows, and documentation in this repository) — is licensed under
+the Creative Commons Attribution 4.0 International License (CC-BY-4.0).
+
+You are free to share and adapt the material for any purpose, even
+commercially, provided you give appropriate credit, link to the license, and
+indicate if changes were made.
+
+- Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+- Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+## Attribution
+
+- Derived from concepts taught in the **"IA First" course by Tech Leads Club
+  (TLC)** — https://www.techleads.club. The course material itself is NOT
+  included or redistributed here; this repository contains original artifacts
+  that apply those principles.
+- The vendored skill at `.claude/skills/skill-architect/` is by **Felipe
+  Rodrigues** (github.com/felipfr), originally licensed CC-BY-4.0; its
+  attribution is preserved in its `SKILL.md` frontmatter.
+
+When reusing or merging this harness into another project, retain this
+attribution.
