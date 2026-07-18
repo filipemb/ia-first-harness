@@ -28,7 +28,7 @@ Aprendizado durável vira artefato, não memória pessoal. Por ser guardrail, es
 - `.claude/rules/constraints-rule.md` — fixar lib/versão/estilo ao escrever prompt/spec.
 - `.claude/rules/fresh-content-rule.md` — injetar doc atual em tarefa sensível a versão.
 - `.claude/rules/context-handoff-rule.md` — handoff por arquivo ao trocar de janela.
-- `.claude/rules/model-strategy-rule.md` — modelo forte planeja, barato implementa.
+- `.claude/rules/model-strategy-rule.md` — modelo forte planeja, barato implementa; tier por papel de subagente; escalar não corrige lacuna de spec (`needs-spec` vs `needs-stronger-model`).
 - `.claude/rules/subagent-vs-skill-rule.md` — isolar (subagente/fan-out) vs continuar (skill/thread) ao delegar ou paralelizar.
 
 ## Skills
